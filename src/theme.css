@@ -1,0 +1,102 @@
+/*
+ * OncoBench Clinical — Design Token Theme
+ * Source: Figma OBC-Dev file (visual extraction)
+ * Format: Tailwind v4 @theme (CSS-only, no tailwind.config.js)
+ */
+
+@theme {
+  /* ─── Brand Blue ─────────────────────────────────────────────
+     Usage: OncoBench logo, links, column headers, action icons
+     Base: #1565C0
+  ──────────────────────────────────────────────────────────── */
+  --color-brand-blue-50:  #ebf4fe;
+  --color-brand-blue-100: #d1e8fc;
+  --color-brand-blue-200: #a3d1f9;
+  --color-brand-blue-300: #75b9f6;
+  --color-brand-blue-400: #47a2f3;
+  --color-brand-blue-500: #1e8ae8;
+  --color-brand-blue-600: #1565c0;
+  --color-brand-blue-700: #0f4e9a;
+  --color-brand-blue-800: #0a3775;
+  --color-brand-blue-900: #062050;
+  --color-brand-blue-950: #031430;
+
+  /* ─── Brand Navy ─────────────────────────────────────────────
+     Usage: Sidebar background, CTA buttons, active pagination
+     Base: #1A3A5F
+  ──────────────────────────────────────────────────────────── */
+  --color-brand-navy-50:  #ebf0f8;
+  --color-brand-navy-100: #c8d8ec;
+  --color-brand-navy-200: #a5c0e0;
+  --color-brand-navy-300: #82a8d4;
+  --color-brand-navy-400: #5f90c8;
+  --color-brand-navy-500: #3c78bc;
+  --color-brand-navy-600: #2a5c98;
+  --color-brand-navy-700: #1e4a7a;
+  --color-brand-navy-800: #1a3a5f;
+  --color-brand-navy-900: #12284a;
+  --color-brand-navy-950: #0a1a30;
+
+  /* ─── Brand Pink ─────────────────────────────────────────────
+     Usage: "CLINICAL" logo text, decorative accents
+     Base: #D81B60
+  ──────────────────────────────────────────────────────────── */
+  --color-brand-pink-50:  #fdf2f7;
+  --color-brand-pink-100: #fbddef;
+  --color-brand-pink-200: #f7bbdf;
+  --color-brand-pink-300: #f399cf;
+  --color-brand-pink-400: #ef77bf;
+  --color-brand-pink-500: #e84a9d;
+  --color-brand-pink-600: #d81b60;
+  --color-brand-pink-700: #b01650;
+  --color-brand-pink-800: #881140;
+  --color-brand-pink-900: #600b2e;
+  --color-brand-pink-950: #400620;
+
+  /* ─── Brand Purple ───────────────────────────────────────────
+     Usage: Nav product pills (OncoBench Lab, OncoTwin, etc.)
+     Base: #6D28D9
+  ──────────────────────────────────────────────────────────── */
+  --color-brand-purple-50:  #f5f0fe;
+  --color-brand-purple-100: #ede6fd;
+  --color-brand-purple-200: #dacdfb;
+  --color-brand-purple-300: #c7b4f9;
+  --color-brand-purple-400: #b49bf7;
+  --color-brand-purple-500: #9b79f4;
+  --color-brand-purple-600: #8253ec;
+  --color-brand-purple-700: #6d28d9;
+  --color-brand-purple-800: #5720b0;
+  --color-brand-purple-900: #411888;
+  --color-brand-purple-950: #2c1060;
+
+  /* ─── Brand Amber ────────────────────────────────────────────
+     Usage: Highlight text ("16K+ patients"), patient ID labels
+     Base: #F59E0B
+  ──────────────────────────────────────────────────────────── */
+  --color-brand-amber-50:  #fffbeb;
+  --color-brand-amber-100: #fef3c7;
+  --color-brand-amber-200: #fde68a;
+  --color-brand-amber-300: #fcd34d;
+  --color-brand-amber-400: #fbbf24;
+  --color-brand-amber-500: #f59e0b;
+  --color-brand-amber-600: #d97706;
+  --color-brand-amber-700: #b45309;
+  --color-brand-amber-800: #92400e;
+  --color-brand-amber-900: #78350f;
+  --color-brand-amber-950: #451a03;
+
+  /* ─── Login Gradient ─────────────────────────────────────────
+     Usage: Login page full-bleed background gradient
+     from-login-from to-login-to (left → right)
+  ──────────────────────────────────────────────────────────── */
+  --color-login-from: #1a2355;
+  --color-login-to:   #6b1fa8;
+
+  /* ─── Status ─────────────────────────────────────────────────
+     Usage: "Alive" badge, success states
+  ──────────────────────────────────────────────────────────── */
+  --color-status-success: #22c55e;
+  --color-status-warning: #f59e0b;
+  --color-status-danger:  #dc2626;
+  --color-status-info:    #1565c0;
+}
